@@ -159,6 +159,11 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
 .quote-form::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--brand-gradient)}
 .quote-title{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
 .form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:15px}
+.quote-eligibility{min-width:0;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px}
+.quote-eligibility legend{padding-inline:4px;font-weight:750}
+.quote-eligibility-options{display:flex;flex-wrap:wrap;gap:8px 18px}
+.quote-eligibility-options label{display:inline-flex;align-items:center;gap:6px;min-height:30px;cursor:pointer}
+.quote-eligibility-options input{width:16px;height:16px;margin:0;accent-color:var(--deep-red)}
 .quote-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .consent{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
 .consent label{display:inline-flex;align-items:center;gap:6px}
@@ -341,6 +346,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-gv80" value="제네시스 GV80" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -350,7 +362,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-gv80" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-gv80" class="form-status" role="status" hidden></p>
       </form>
@@ -362,6 +374,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-g80" value="제네시스 G80" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -371,7 +390,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-g80" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-g80" class="form-status" role="status" hidden></p>
       </form>
@@ -383,6 +402,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-avante" value="현대 아반떼" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -392,7 +418,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-avante" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-avante" class="form-status" role="status" hidden></p>
       </form>
@@ -404,6 +430,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-sonata" value="현대 쏘나타" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -413,7 +446,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-sonata" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-sonata" class="form-status" role="status" hidden></p>
       </form>
@@ -425,6 +458,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-sorento" value="기아 쏘렌토" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -434,7 +474,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-sorento" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-sorento" class="form-status" role="status" hidden></p>
       </form>
@@ -446,6 +486,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-carnival" value="기아 카니발" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -455,7 +502,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-carnival" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-carnival" class="form-status" role="status" hidden></p>
       </form>
@@ -467,6 +514,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-palisade" value="현대 팰리세이드" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -476,7 +530,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-palisade" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-palisade" class="form-status" role="status" hidden></p>
       </form>
@@ -488,6 +542,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-grandeur" value="현대 그랜저" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -497,7 +558,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-grandeur" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-grandeur" class="form-status" role="status" hidden></p>
       </form>
@@ -509,6 +570,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-casper" value="현대 캐스퍼" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -518,7 +586,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-casper" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-casper" class="form-status" role="status" hidden></p>
       </form>
@@ -530,6 +598,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-morning" value="기아 모닝" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -539,7 +614,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-morning" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-morning" class="form-status" role="status" hidden></p>
       </form>
@@ -551,6 +626,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-bmw5" value="BMW 5시리즈" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -560,7 +642,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-bmw5" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-bmw5" class="form-status" role="status" hidden></p>
       </form>
@@ -572,6 +654,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-eclass" value="벤츠 E클래스" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -581,7 +670,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-eclass" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-eclass" class="form-status" role="status" hidden></p>
       </form>
@@ -593,6 +682,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-k8" value="기아 K8" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -602,7 +698,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-k8" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-k8" class="form-status" role="status" hidden></p>
       </form>
@@ -614,6 +710,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-staria" value="현대 스타리아" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -623,7 +726,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-staria" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-staria" class="form-status" role="status" hidden></p>
       </form>
@@ -635,6 +738,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-k5" value="기아 K5" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -644,7 +754,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-k5" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-k5" class="form-status" role="status" hidden></p>
       </form>
@@ -656,6 +766,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-ray" value="기아 레이" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -665,7 +782,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-ray" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-ray" class="form-status" role="status" hidden></p>
       </form>
@@ -677,6 +794,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-model3" value="테슬라 모델3" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -686,7 +810,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-model3" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-model3" class="form-status" role="status" hidden></p>
       </form>
@@ -698,6 +822,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-modely" value="테슬라 모델Y" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -707,7 +838,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-modely" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-modely" class="form-status" role="status" hidden></p>
       </form>
@@ -719,6 +850,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-sportage" value="기아 스포티지" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -728,7 +866,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-sportage" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-sportage" class="form-status" role="status" hidden></p>
       </form>
@@ -740,6 +878,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-tucson" value="현대 투싼" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -749,7 +894,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-tucson" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-tucson" class="form-status" role="status" hidden></p>
       </form>
@@ -761,6 +906,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-seltos" value="기아 셀토스" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -770,7 +922,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-seltos" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-seltos" class="form-status" role="status" hidden></p>
       </form>
@@ -782,6 +934,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-k9" value="기아 K9" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -791,7 +950,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-k9" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-k9" class="form-status" role="status" hidden></p>
       </form>
@@ -803,6 +962,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-trailblazer" value="쉐보레 트레일블레이저" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -812,7 +978,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-trailblazer" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-trailblazer" class="form-status" role="status" hidden></p>
       </form>
@@ -824,6 +990,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-gv70" value="제네시스 GV70" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -833,7 +1006,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-gv70" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-gv70" class="form-status" role="status" hidden></p>
       </form>
@@ -845,6 +1018,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-santafe" value="현대 싼타페" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -854,7 +1034,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-santafe" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-santafe" class="form-status" role="status" hidden></p>
       </form>
@@ -866,6 +1046,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -875,7 +1062,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status" class="form-status" role="status" hidden></p>
       </form>
@@ -1412,6 +1599,13 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
           <label class="field">원하시는 차종<input name="vehicle" id="vehicle-bottom" type="text" maxlength="80" placeholder="예: 쏘렌토 또는 차종 미정" required></label>
           <label class="field">연락처<input name="phone" type="tel" inputmode="tel" maxlength="16" placeholder="010-XXXX-XXXX" required></label>
         </div>
+        <fieldset class="quote-eligibility">
+          <legend>현재 연체 중이거나 채무불이행 상태이신가요?</legend>
+          <div class="quote-eligibility-options">
+            <label><input type="radio" name="debt_status" value="yes" required> 예</label>
+            <label><input type="radio" name="debt_status" value="no" required> 아니요</label>
+          </div>
+        </fieldset>
         <div class="quote-actions">
           <div class="consent">
             <label><input name="consent" type="checkbox" value="yes" required> 개인정보 수집 및 이용에 동의합니다. (필수)</label>
@@ -1421,7 +1615,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
         </div>
         <details id="privacy-preview-bottom" class="privacy-preview">
           <summary>개인정보 수집 및 이용 안내</summary>
-          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다. 이 미리보기에서는 입력 내용이 전송되거나 저장되지 않습니다.</p>
+          <p>이용 목적은 상담 요청 확인과 연락입니다. 신청 항목은 원하시는 차종과 연락처입니다.</p>
         </details>
         <p id="form-status-bottom" class="form-status" role="status" hidden></p>
       </form>
@@ -1557,12 +1751,29 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
     quoteStatus.hidden = false;
   }
 
-  quoteForm.addEventListener("input", () => { quoteStatus.hidden = true; });
+  const debtStatus = quoteForm.elements.debt_status;
+  const debtField = quoteForm.querySelector(".quote-eligibility");
+  const debtBlockedMessage = "현재 연체 중이거나 채무불이행 상태인 경우에는 상담 신청을 진행할 수 없습니다.";
+  quoteForm.addEventListener("input", () => {
+    if (debtStatus.value === "yes") {
+      showStatus(debtBlockedMessage);
+    } else {
+      quoteStatus.hidden = true;
+    }
+  });
+  debtField.addEventListener("change", () => {
+    submit.disabled = debtStatus.value === "yes";
+  });
   quoteForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (submit.disabled) return;
 
     const data = new FormData(quoteForm);
+    const debtAnswer = data.get("debt_status");
+    if (debtAnswer !== "no") {
+      showStatus(debtAnswer === "yes" ? debtBlockedMessage : "연체 또는 채무불이행 상태 여부를 선택해 주세요.");
+      return;
+    }
     const vehicle = String(data.get("vehicle") ?? "").trim();
     const phone = String(data.get("phone") ?? "").trim().replace(/[()\s-]/g, "");
     const consent = data.get("consent") === "yes";
@@ -1584,11 +1795,12 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
     }
 
     if (!live) {
-      showStatus("입력 항목을 확인했습니다. 미리보기에서는 실제로 접수되지 않습니다.");
+      showStatus("현재 상담 신청을 접수할 수 없습니다.");
       return;
     }
 
     submit.disabled = true;
+    debtField.disabled = true;
     showStatus("상담을 접수하고 있습니다.");
     try {
       const response = await fetch(endpoint, {
@@ -1599,11 +1811,12 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
       });
       if (!response.ok || (await response.json()).ok !== true) throw new Error("접수 확인 실패");
       quoteForm.reset();
-      showStatus("견적 상담이 접수되었습니다.");
+      showStatus("상담신청이 완료되었습니다. 담당자가 신청 내용을 확인한 후 상담을 위해 연락드리겠습니다.");
     } catch {
       showStatus("접수를 확인하지 못했습니다. 잠시 후 다시 시도해 주세요.");
     } finally {
-      submit.disabled = false;
+      debtField.disabled = false;
+      submit.disabled = debtStatus.value === "yes";
     }
   });
 
