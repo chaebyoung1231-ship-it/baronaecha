@@ -1829,6 +1829,11 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
       if (!response.ok || (await response.json()).ok !== true) throw new Error("접수 확인 실패");
       quoteForm.reset();
       showStatus("상담신청이 완료되었습니다. 담당자가 신청 내용을 확인한 후 상담을 위해 연락드리겠습니다.");
+      try {
+        window.karrotPixel?.track('SubmitApplication');
+      } catch (error) {
+        console.warn("당근 전환 이벤트 전송 실패", error);
+      }
     } catch {
       showStatus("접수를 확인하지 못했습니다. 잠시 후 다시 시도해 주세요.");
     } finally {
