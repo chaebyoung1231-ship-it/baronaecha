@@ -1672,7 +1672,7 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
   <a class="button primary mobile-cta" href="#quote">상담 신청</a>
 <script>
 window.BARONAECHA = {
-  // 운영 시 HTTPS 신청 접수 URL과 개인정보 안내 URL을 함께 설정하세요.
+  // 접수 주소는 HTTPS를 사용하며, 별도 안내 주소가 없으면 폼 안의 안내를 표시합니다.
   quoteEndpoint: "https://hook.us2.make.com/bek6gs4f23hpxigahp29bj2oxn2ku2fp",
   privacyUrl: "",
   businessInfo: "주식회사 왕카 · 사업자등록번호 192-86-01734",
@@ -1695,7 +1695,7 @@ function httpsUrl(value) {
 
 const endpoint = httpsUrl(config.quoteEndpoint);
 const privacyUrl = httpsUrl(config.privacyUrl);
-const live = Boolean(endpoint && privacyUrl && config.businessInfo.trim());
+const live = Boolean(endpoint && config.businessInfo.trim());
 
 if (config.businessInfo) {
   const business = document.querySelector("#business");
@@ -1754,15 +1754,15 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
   const quoteStatus = quoteForm.querySelector(".form-status");
   const submit = quoteForm.querySelector(".quote-submit");
 
-  if (live) {
+  if (live && privacyUrl) {
     quoteForm.querySelector(".privacy-preview").hidden = true;
     const privacy = quoteForm.querySelector(".consent a");
     privacy.href = privacyUrl;
     privacy.target = "_blank";
     privacy.rel = "noopener";
     privacy.hidden = false;
-    quoteForm.elements.phone.autocomplete = "tel";
   }
+  if (live) quoteForm.elements.phone.autocomplete = "tel";
 
   function showStatus(message) {
     quoteStatus.textContent = message;
