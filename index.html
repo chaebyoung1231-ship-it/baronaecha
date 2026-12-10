@@ -1673,9 +1673,9 @@ summary{cursor:pointer;font-weight:750;padding:6px 0}
 <script>
 window.BARONAECHA = {
   // 운영 시 HTTPS 신청 접수 URL과 개인정보 안내 URL을 함께 설정하세요.
-  quoteEndpoint: "",
+  quoteEndpoint: "https://hook.us2.make.com/bek6gs4f23hpxigahp29bj2oxn2ku2fp",
   privacyUrl: "",
-  businessInfo: "",
+  businessInfo: "주식회사 왕카 · 사업자등록번호 192-86-01734",
 };
 
 const config = window.BARONAECHA;
@@ -1823,9 +1823,8 @@ document.querySelectorAll(".quote-form").forEach((quoteForm) => {
     try {
       const response = await fetch(endpoint, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
         credentials: "omit",
-        body: JSON.stringify({ vehicle, phone, consent }),
+        body: new URLSearchParams({ vehicle, phone, consent: String(consent) }),
       });
       if (!response.ok || (await response.json()).ok !== true) throw new Error("접수 확인 실패");
       quoteForm.reset();
